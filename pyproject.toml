@@ -1,0 +1,19 @@
+[project]
+name = "cost-to-serve-pincode"
+version = "0.1.0"
+description = "Activity-based cost-to-serve per PIN code for a last-mile delivery network"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "openpyxl"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["cts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
